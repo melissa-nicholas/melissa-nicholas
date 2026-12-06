@@ -27,9 +27,9 @@ With over a decade of experience across analytics engineering, business intellig
 
 ## Selected projects
 
-- [LLM Data Dictionary](https://github.com/melissa-nicholas/llm-data-dictionary) — A containerized prototype for automated metadata generation using Python, Streamlit, and LLMs.
-- [Airflow Data Pipeline](https://github.com/melissa-nicholas/airflow-data-pipeline) — An end-to-end ELT reference implementation using Airflow, dbt, and DuckDB.
-- [Customer Lifecycle Analytics](https://github.com/melissa-nicholas/ecommerce-subscription-analytics) — Dimensional modeling, customer behavior analysis, and exploratory predictive modeling.
+- [LLM Data Dictionary](https://github.com/melissa-nicholas/llm-data-dictionary) — A containerized metadata generation application with local data profiling, privacy-conscious LLM integration, human review, and automated tests.
+- [Orchestrated ELT and Dimensional Modeling](https://github.com/melissa-nicholas/airflow-data-pipeline) — A reproducible ELT pipeline using Airflow, dbt, and DuckDB, with dimensional modeling, data quality tests, and CI.
+- [E-commerce Operations & Customer Experience](https://github.com/melissa-nicholas/ecommerce-operations-analytics) — Order-grain dimensional modeling, adjusted statistical analysis of delivery delays and customer satisfaction, and freight benchmarking that reduces out-of-time MAE by 41% against a median baseline.
 
 ## Education
 
